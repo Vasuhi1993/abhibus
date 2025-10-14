@@ -5,7 +5,7 @@ public class Ktm implements Bike{
 		System.out.println("bike cost is 60k");
 	}
 	public void speed() {
-		System.out.println("Speed is 60km/ltr");
+		System.out.println("Speed of the bikeis 60km/ltr");
 
 	}
 	public static void main(String[] args) {
